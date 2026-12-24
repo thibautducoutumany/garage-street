@@ -1,0 +1,7 @@
+{
+  "platforms": {},
+  "advertisement": {
+    "interstitial": { "placements": [ { "id": "level_up" } ] },
+    "rewarded": { "placements": [ { "id": "bonus" } ] }
+  }
+}

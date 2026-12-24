@@ -1,0 +1,4 @@
+Garage Street
+Car part pictures: photos taken by the developer of his own car, cut out and retouched for the game (brand logos and plates removed). Small hardware (screws, nuts, bolts, plugs, bulbs...) modelled for the game.
+Music and sounds: original compositions, played with the Fluid (R3) GM SoundFont by Frank Wen and contributors (MIT license, Copyright 2000-2002, 2008 Frank Wen).
+Playgama Bridge SDK: see playgama-bridge-LICENSE.txt
